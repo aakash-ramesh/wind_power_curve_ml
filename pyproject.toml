@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wind-power-model"
+version = "0.1.0"
+description = "Wind power forecasting model with physics-inspired features and CatBoost/LightGBM ensembling."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7",
+  "catboost>=1.2",
+  "lightgbm>=4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
